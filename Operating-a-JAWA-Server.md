@@ -2,6 +2,8 @@
 
 On a standard install JAWA lives in `/usr/local/jawa`, runs as the `jawa` user under systemd, and sits behind nginx.
 
+> **nginx comes from your OS.** The installer installs the distribution's own `nginx` package and writes JAWA's site config; JAWA does not bundle or pin nginx. Keep it patched with your normal OS security updates (Ubuntu and Red Hat backport fixes without changing the version number). JAWA works with any current nginx, including the nginx.org packages; it only needs nginx to proxy to `127.0.0.1:8000`.
+
 ```bash
 sudo systemctl status jawa
 ```

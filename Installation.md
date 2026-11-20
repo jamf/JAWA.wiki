@@ -103,6 +103,8 @@ Refer to the "JAWA Administrators Guide" in the [current release](https://github
 
 JAWA listens on `127.0.0.1:8000` behind the nginx proxy. Set the `JAWA_BIND` environment variable (for example `JAWA_BIND=0.0.0.0`) only for setups without nginx.
 
+> **nginx comes from your OS.** The installer installs the distribution's own `nginx` package and writes JAWA's site config; JAWA does not bundle or pin nginx. Keep it patched with your normal OS security updates (Ubuntu and Red Hat backport fixes without changing the version number). JAWA works with any current nginx, including the nginx.org packages; it only needs nginx to proxy to `127.0.0.1:8000`.
+
 ### Configuration Steps:
 
 1. Log in to JAWA with your Jamf Pro URL and Jamf Pro Administrator Credentials.
