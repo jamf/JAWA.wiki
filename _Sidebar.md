@@ -1,0 +1,1 @@
+**Pages:** [Home](Home) · [Installation](Installation) · [Writing Automation Scripts](Writing-Automation-Scripts) · [Tap Actions](Tap-Actions) · [Operating a JAWA Server](Operating-a-JAWA-Server) · [Release Notes](Release-Notes) · [Roadmap](Roadmap) · [Screenshots](JAWA-Screenshots)
